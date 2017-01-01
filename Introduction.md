@@ -87,7 +87,3 @@ random number generator. There is a high possibilty for an attacker to guess the
 can proof an use  connecting and running commands in peer's machine. **geconet** carefully choose a time-unrelated  
 verification number for each established connection in order to avoid or at least make it more diffcult for an  
 attacker to lauch blind or proofing attacks.  
-
-## Architecture
-
-waiting...
