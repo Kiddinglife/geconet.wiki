@@ -1,5 +1,4 @@
 
-## Why use geconet instead of TCP or Reliable UDP？
 - **no head-of-line blocking**      
 TCP imposes a strictly reliable and ording data transmittions. However, if a user data message  
 is lost during transit, all subsequent user data messages are delayed until the lost messag   
